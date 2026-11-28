@@ -1,6 +1,6 @@
 {
- "key": "f9d66eee",
- "stars": 20,
+ "key": "8c4aca4e",
+ "stars": 21,
  "contributions": 486,
  "repos": 26,
  "followers": 4,
@@ -226,6 +226,15 @@
    "topics": []
   },
   {
+   "name": "MONOLITH",
+   "url": "https://github.com/Everelsu/MONOLITH",
+   "text": "Password manager",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "vpn-service",
    "url": "https://github.com/Everelsu/vpn-service",
    "text": "",
@@ -385,15 +394,6 @@
    "fork": true,
    "stars": 0,
    "language": "Lua",
-   "topics": []
-  },
-  {
-   "name": "MONOLITH",
-   "url": "https://github.com/Everelsu/MONOLITH",
-   "text": "Password manager",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
    "topics": []
   }
  ]
