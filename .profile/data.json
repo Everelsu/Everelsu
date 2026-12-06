@@ -1,6 +1,6 @@
 {
- "key": "870cfd4a",
- "stars": 21,
+ "key": "2c58980c",
+ "stars": 22,
  "contributions": 487,
  "repos": 27,
  "followers": 4,
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 1,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 13,
@@ -143,12 +106,25 @@
    {
     "c": 0,
     "day": 5,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 10
  },
  "pins": [],
@@ -178,21 +154,21 @@
    "topics": []
   },
   {
+   "name": "SpellBrigade",
+   "url": "https://github.com/Everelsu/SpellBrigade",
+   "text": "All my spellbrigade mods source code",
+   "fork": false,
+   "stars": 3,
+   "language": "C#",
+   "topics": []
+  },
+  {
    "name": "Raspisanie",
    "url": "https://github.com/Everelsu/Raspisanie",
    "text": "",
    "fork": false,
    "stars": 3,
    "language": "Dart",
-   "topics": []
-  },
-  {
-   "name": "SpellBrigade",
-   "url": "https://github.com/Everelsu/SpellBrigade",
-   "text": "All my spellbrigade mods source code",
-   "fork": false,
-   "stars": 2,
-   "language": "C#",
    "topics": []
   },
   {
