@@ -1,5 +1,5 @@
 {
- "key": "c29cafe3",
+ "key": "efbe05c2",
  "stars": 22,
  "contributions": 492,
  "repos": 31,
@@ -128,9 +128,13 @@
    {
     "c": 1,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
