@@ -1,5 +1,5 @@
 {
- "key": "ec3b988",
+ "key": "9e7eee89",
  "stars": 22,
  "contributions": 492,
  "repos": 31,
@@ -138,7 +138,7 @@
    "url": "https://github.com/Everelsu/Noctrinth",
    "text": "Modrinth Launcher fork",
    "fork": true,
-   "stars": 32,
+   "stars": 33,
    "language": "Rust",
    "topics": [
     "launcher",
